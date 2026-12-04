@@ -1,7 +1,0 @@
-        1. UI — Interfața grafică
-     Se ocupă doar de afișarea informațiilor și de preluarea acțiunilor utilizatorului (bibliotecar/operator), catalogul de cărți, gestiunea cititorilor, modulul de împrumut și restituire, căutări/filtrări și rapoarte.
-Rol: validează formatele de bază (ex. câmpuri obligatorii, date calendaristice) și trimite comenzi către stratul de logică, fără să scrie interogări SQL directe sau reguli de împrumut în codul butoanelor.
-        2. Stratul de logică a aplicației
-   Conține regulile specifice domeniului de bibliotecă și coordonează fluxurile dintre interfață și date. De exemplu, verifică dacă exemplarul este disponibil, dacă cititorul nu a depășit limita maximă de cărți împrumutate sau dacă are penalități/întârzieri active.
-           3. Stratul de date 
-    Gestionează salvarea și citirea persistentă a datelor, izolând restul aplicației de detaliile bazei de date. Stochează tabelele relaționale (Carti, Cititori, Imprumuturi — eventual Autori/Categorii) și asigură integritatea referențială și tranzacțiile (de exemplu, înregistrarea împrumutului și scăderea stocului disponibil se fac împreună)
